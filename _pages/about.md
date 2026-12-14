@@ -8,7 +8,9 @@ redirect_from:
   - /about.html
 ---
 
-I'm a computer scientist and software engineer with a passion for people and technology. 
+I'm an academic and software engineer with a passion for people and technology. 
+
+In December 2026, I joined the [School of Information Management](https://www.wgtn.ac.nz/sim/study/subjects) at [Te Herenga Waka – Victoria University of Wellington](https://www.wgtn.ac.nz/) as a Lecturer in Information Systems. My research interests span information visualisation, corpus linguistics and human-computer interaction, with a view to helping people make sense of complex data. 
 
 I previously worked as a Data Engineer at [eXate](https://www.exate.com/), a London-based data privacy and security company, where I developed scalable data-processing solutions to help organisations protect sensitive information.
 
